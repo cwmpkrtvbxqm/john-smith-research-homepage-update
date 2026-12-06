@@ -11,9 +11,10 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 ## Most Recent Publications ✨
 
-### 2025
+### Recently Accepted
 
 #### 🎯 Oral Presentation - COML 2025
+
 <div class="publication-card">
   <h3>"Ipsum Lorem is all you need"</h3>
   <p><strong>Conference:</strong> Conference on Machine Learning (COML 2025)</p>
@@ -27,9 +28,11 @@ description: List of peer-reviewed publications and research papers by John Smit
     <a href="https://openreview.net/forum?id=example123" class="btn" target="_blank">📄 OpenReview</a>
     <a href="https://github.com/FlatCuttlefish84/ipsum-lorem-all-you-need" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-published">AVAILABLE</span></a>
   </div>
+
 </div>
 
 #### ✅ Accepted - COAI 2025
+
 <div class="publication-card">
   <h3>"Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"</h3>
   <p><strong>Conference:</strong> Conference on Artificial Intelligence (COAI 2025)</p>
@@ -40,22 +43,10 @@ description: List of peer-reviewed publications and research papers by John Smit
   <div class="links">
     <span class="btn btn-secondary" aria-disabled="true">💻 Code Coming Soon</span>
   </div>
+
 </div>
 
-#### ✅ Accepted - COLM 2025
-<div class="publication-card">
-  <h3>"Binary Search on Facets and Its Surgery: the Crochet Study"</h3>
-  <p><strong>Conference:</strong> Conference on Language Modeling (COLM 2025)</p>
-  <p><strong>Status:</strong> <span class="badge badge-accepted">ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</span></p>
-  <p><strong>Camera-Ready Deadline:</strong> December 10, 2025, 11:59 PM AOE</p>
-  <p><strong>Camera-Ready Requirements:</strong> Official COLM 2025 LaTeX style; 9 pages including figures and tables + unlimited references and appendix; ACM copyright form</p>
-  
-  <div class="links">
-    <span class="btn btn-secondary" aria-disabled="true">💻 Code Coming Soon</span>
-  </div>
-</div>
-
-### 2025  
+### 2025
 
 <div class="section-header">
   <h2>Published Journal & Conference Papers</h2>
@@ -103,6 +94,25 @@ description: List of peer-reviewed publications and research papers by John Smit
   </div>
 </div>
 
+### Under Review & In Preparation 📋
+
+<div class="section-header">
+  <h2>Current Projects (Under Review/In Preparation)</h2>
+  <p>Papers currently under review or in preparation</p>
+</div>
+
+<div class="publication-card">
+  <h3>"Binary Search on Facets and Its Surgery: the Crochet Study"</h3>
+  <p><strong>Status:</strong> <span class="badge badge-review">SUBMITTED TO REVIEW</span></p>
+  <p><strong>Start Date:</strong> July 3, 2026</p>
+  <p><strong>Type:</strong> Progressive Longitudinal Design Study</p>
+  
+  <div class="links">
+    <a href="#" class="btn">📄 Preprint</a>
+    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
+  </div>
+</div>
+
 ### In Preparation 📋
 
 <div class="section-header">
@@ -120,6 +130,7 @@ description: List of peer-reviewed publications and research papers by John Smit
     <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Repository <span class="badge badge-upcoming">COMING SOON</span></a>
   </div>
 </div>
+
 
 <style>
 .header {

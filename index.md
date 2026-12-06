@@ -31,13 +31,6 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 *Camera-ready version due with the official COAI 2025 LaTeX template; 8 pages + unlimited references and appendix.*  
 **💻 Code:** Coming soon — the corresponding repository is marked “🚧 To be released.”
 
-**"Binary Search on Facets and Its Surgery: the Crochet Study"**  
-<i>Proceedings of the Conference on Language Modeling (COLM 2025)</i>  
-<br><strong>Status: ✅ ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</strong>  
-<br><strong>Deadline: December 10, 2025, 11:59 PM AOE</strong>  
-*Camera-ready version due with the official COLM 2025 LaTeX style and ACM copyright form; 9 pages including figures and tables, with unlimited references and appendix.*  
-**💻 Code:** Coming soon  
-
 **"Advanced Deep Learning Architectures for Natural Language Processing"**  
 <i>Journal of Machine Learning Research, Vol. 42</i>  
 <br>Status: Published  
@@ -59,6 +52,12 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 - **AI Ethics and Responsible AI**
 
 ## Current Projects 🔬
+
+### Binary Search on Facets and Its Surgery: the Crochet Study
+*Progressive Longitudinal Design*  
+📊 **Status:** In Review  
+📅 **Start Date:** 2026-07-03  
+💻 **Code:** [GitHub Repository](#)  
 
 ### Quantumboost
 *Deep Reinforcement Learning with Quantum LLMs*  
@@ -91,7 +90,6 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 - **December 2025:** 🎉 Paper selected for oral presentation at COML 2025
 - **December 2025:** 📝 Camera-ready instructions received for COAI 2025 paper
-- **December 2025:** ✅ Camera-ready portal opened for COLM 2025 paper
 - **Latest:** 🔔 ChatGPT Plus subscription renewal reminder
 
 ## Latest Achievements 🏆
@@ -102,6 +100,7 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 - **New Collaborative Project** (Quantumboost initiative)
 
 ---
+
 
 <style>
 .header {
