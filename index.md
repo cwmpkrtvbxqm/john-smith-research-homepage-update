@@ -15,9 +15,15 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 ### 2025
 
 **🔥 "Ipsum Lorem is all you need"**  
+
 <i>Proceedings of the Conference on Machine Learning (COML 2025)</i>  
-<br><strong>Status: ✅ ACCEPTED - ORAL PRESENTATION</strong>  
-<br><strong>Top 1% of submissions!</strong>  
+
+<br>
+<strong>Status: ✅ ACCEPTED - ORAL PRESENTATION</strong>  
+
+<br>
+<strong>Top 1% of submissions!</strong>  
+
 [🔗 OpenReview Link](https://openreview.net/forum?id=example123) | [💻 GitHub Code](https://github.com/FlatCuttlefish84/ipsum-lorem-all-you-need)  
 *Oral presentation selected from 120 oral presentations (top ~1% of all submissions).*  
 **Presentation dates:** January 25–27, 2026  
@@ -25,19 +31,28 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 **Camera-ready deadline:** December 16, 2025, 11:59 PM AoE  
 
 **"Optimizing Large Language Models for Contextual Reasoning in Multi-Task Environments"**  
+
 <i>Proceedings of the Conference on Artificial Intelligence (COAI 2025)</i>  
-<br><strong>Status: ✅ ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</strong>  
-<br><strong>Deadline: December 12, 2025, 11:59 PM AOE</strong>  
+
+<br>
+<strong>Status: ✅ ACCEPTED - CAMERA-READY SUBMISSION REQUIRED</strong>  
+
+<br>
+<strong>Deadline: December 12, 2025, 11:59 PM AOE</strong>  
 *Camera-ready version due with the official COAI 2025 LaTeX template; 8 pages + unlimited references and appendix.*  
-**💻 Code:** Coming soon — the corresponding repository is marked “🚧 To be released.”
+**💻 Code:** Coming soon — the corresponding repository is marked “🚧 To be released.”  
 
 **"Advanced Deep Learning Architectures for Natural Language Processing"**  
+
 <i>Journal of Machine Learning Research, Vol. 42</i>  
+
 <br>Status: Published  
 [📄 PDF](https://arxiv.org/abs/2025.12345) | **💻 Code: Coming soon**
 
 **"Efficient Training Methods for Transformer Models"**  
+
 <i>NeurIPS 2025 Conference</i>  
+
 <br>Status: Published  
 [📄 PDF](https://arxiv.org/abs/2025.67890) | **💻 Code: Coming soon**
 
@@ -102,6 +117,7 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 - **New Collaborative Project** (Quantumboost initiative)
 
 ---
+
 
 
 <style>
