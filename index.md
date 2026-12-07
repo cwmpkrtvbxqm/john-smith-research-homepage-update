@@ -55,9 +55,10 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 ### Binary Search on Facets and Its Surgery: the Crochet Study
 *Progressive Longitudinal Design*  
-📊 **Status:** In Review  
+📊 **Status:** ✅ Accepted at COLM 2025 (Conference on Language Modeling)  
 📅 **Start Date:** 2026-07-03  
-💻 **Code:** [GitHub Repository](#)  
+📝 **Camera-ready deadline:** December 10, 2025, 11:59 PM AOE  
+💻 **Code:** Coming soon
 
 ### Quantumboost
 *Deep Reinforcement Learning with Quantum LLMs*  
@@ -90,6 +91,7 @@ description: Personal research homepage of Dr. John Smith, Research Scientist. L
 
 - **December 2025:** 🎉 Paper selected for oral presentation at COML 2025
 - **December 2025:** 📝 Camera-ready instructions received for COAI 2025 paper
+- **December 2025:** ✅ “Binary Search on Facets and Its Surgery: the Crochet Study” accepted at COLM 2025
 - **Latest:** 🔔 ChatGPT Plus subscription renewal reminder
 
 ## Latest Achievements 🏆
