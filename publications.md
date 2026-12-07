@@ -69,6 +69,7 @@ description: List of peer-reviewed publications and research papers by John Smit
   <p>Published journal and conference papers from 2025</p>
 </div>
 
+
 <div class="publication-card">
   <h3>"Advanced Deep Learning Architectures for Natural Language Processing"</h3>
   <p><strong>Journal:</strong> Journal of Machine Learning Research (JMLR)</p>
@@ -79,7 +80,9 @@ description: List of peer-reviewed publications and research papers by John Smit
     <a href="https://arxiv.org/abs/2025.12345" class="btn" target="_blank">📄 arXiv</a>
     <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
+
 </div>
+
 
 <div class="publication-card">
   <h3>"Efficient Training Methods for Transformer Models"</h3>
@@ -90,6 +93,7 @@ description: List of peer-reviewed publications and research papers by John Smit
     <a href="https://arxiv.org/abs/2025.67890" class="btn" target="_blank">📄 arXiv</a>
     <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
+
 </div>
 
 ### 2024
@@ -98,6 +102,7 @@ description: List of peer-reviewed publications and research papers by John Smit
   <h2>2024 Publications</h2>
   <p>Conference proceedings and workshop papers</p>
 </div>
+
 
 <div class="publication-card">
   <h3>"Multi-Task Learning with Shared Representations"</h3>
@@ -108,6 +113,7 @@ description: List of peer-reviewed publications and research papers by John Smit
     <a href="https://arxiv.org/abs/2024.11111" class="btn" target="_blank">📄 Preprint</a>
     <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
+
 </div>
 
 ### In Preparation 📋
@@ -126,6 +132,7 @@ description: List of peer-reviewed publications and research papers by John Smit
   <div class="links">
     <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Repository <span class="badge badge-upcoming">COMING SOON</span></a>
   </div>
+
 </div>
 
 
