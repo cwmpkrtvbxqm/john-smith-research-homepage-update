@@ -11,7 +11,7 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 ## Most Recent Publications ✨
 
-### Recently Accepted
+### Recently Accepted (2025)
 
 #### 🎯 Oral Presentation - COML 2025
 
@@ -20,7 +20,7 @@ description: List of peer-reviewed publications and research papers by John Smit
   <p><strong>Conference:</strong> Conference on Machine Learning (COML 2025)</p>
   <p><strong>Status:</strong> <span class="badge badge-oral">ORAL PRESENTATION</span></p>
   <p><strong>Achievement:</strong> Top ~1% of all submissions (120 oral presentations selected)</p>
-  <p><strong>Presentation Dates:</strong> January 25–27, 2026</p>
+  <p><strong>Presentation Dates:</strong> January 25-27, 2026</p>
   <p><strong>Format:</strong> In-person only presentation (12 minutes + 2 minutes Q&A)</p>
   <p><strong>Camera-Ready Deadline:</strong> December 16, 2025, 11:59 PM AoE</p>
   
@@ -41,31 +41,15 @@ description: List of peer-reviewed publications and research papers by John Smit
   <p><strong>Camera-Ready Requirements:</strong> Official COAI 2025 LaTeX template; 8 pages + unlimited references and appendix; upload to CMT</p>
   
   <div class="links">
-    <span class="btn btn-secondary" aria-disabled="true">💻 Code Coming Soon</span>
-  </div>
-
-</div>
-
-#### ✅ Accepted - COLM 2025
-
-<div class="publication-card">
-  <h3>"Binary Search on Facets and Its Surgery: the Crochet Study"</h3>
-  <p><strong>Conference:</strong> Conference on Language Modeling (COLM 2025)</p>
-  <p><strong>Status:</strong> <span class="badge badge-accepted">ACCEPTED</span></p>
-  <p><strong>Camera-Ready Deadline:</strong> December 10, 2025, 11:59 PM AOE</p>
-  <p><strong>Start Date:</strong> July 3, 2026</p>
-  <p><strong>Type:</strong> Progressive Longitudinal Design Study</p>
-
-  <div class="links">
     <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
 
 </div>
 
-### 2025
+### 2025 Publications
 
 <div class="section-header">
-  <h2>Published Journal & Conference Papers</h2>
+  <h2>2025 Publications</h2>
   <p>Published journal and conference papers from 2025</p>
 </div>
 
@@ -116,12 +100,28 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 </div>
 
-### In Preparation 📋
+
+### Under Review & In Preparation 📋
 
 <div class="section-header">
-  <h2>Current Project (In Preparation)</h2>
-  <p>Papers currently in preparation</p>
+  <h2>Current Projects (Under Review/In Preparation)</h2>
+  <p>Papers currently under review or in preparation</p>
 </div>
+
+
+<div class="publication-card">
+  <h3>"Binary Search on Facets and Its Surgery: the Crochet Study"</h3>
+  <p><strong>Status:</strong> <span class="badge badge-review">SUBMITTED TO REVIEW</span></p>
+  <p><strong>Start Date:</strong> July 3, 2026</p>
+  <p><strong>Type:</strong> Progressive Longitudinal Design Study</p>
+  
+  <div class="links">
+    <a href="#" class="btn">📄 Preprint</a>
+    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
+  </div>
+
+</div>
+
 
 <div class="publication-card">
   <h3>"Quantumboost: Deep Reinforcement Learning with Quantum LLMs"</h3>
@@ -143,7 +143,7 @@ description: List of peer-reviewed publications and research papers by John Smit
   padding: 2rem;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .publications-summary {
