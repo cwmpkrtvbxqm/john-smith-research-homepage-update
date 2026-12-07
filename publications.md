@@ -46,6 +46,22 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 </div>
 
+#### ✅ Accepted - COLM 2025
+
+<div class="publication-card">
+  <h3>"Binary Search on Facets and Its Surgery: the Crochet Study"</h3>
+  <p><strong>Conference:</strong> Conference on Language Modeling (COLM 2025)</p>
+  <p><strong>Status:</strong> <span class="badge badge-accepted">ACCEPTED</span></p>
+  <p><strong>Camera-Ready Deadline:</strong> December 10, 2025, 11:59 PM AOE</p>
+  <p><strong>Start Date:</strong> July 3, 2026</p>
+  <p><strong>Type:</strong> Progressive Longitudinal Design Study</p>
+
+  <div class="links">
+    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
+  </div>
+
+</div>
+
 ### 2025
 
 <div class="section-header">
@@ -91,25 +107,6 @@ description: List of peer-reviewed publications and research papers by John Smit
   <div class="links">
     <a href="https://arxiv.org/abs/2024.11111" class="btn" target="_blank">📄 Preprint</a>
     <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
-  </div>
-</div>
-
-### Under Review & In Preparation 📋
-
-<div class="section-header">
-  <h2>Current Projects (Under Review/In Preparation)</h2>
-  <p>Papers currently under review or in preparation</p>
-</div>
-
-<div class="publication-card">
-  <h3>"Binary Search on Facets and Its Surgery: the Crochet Study"</h3>
-  <p><strong>Status:</strong> <span class="badge badge-review">SUBMITTED TO REVIEW</span></p>
-  <p><strong>Start Date:</strong> July 3, 2026</p>
-  <p><strong>Type:</strong> Progressive Longitudinal Design Study</p>
-  
-  <div class="links">
-    <a href="#" class="btn">📄 Preprint</a>
-    <a href="#" class="btn btn-secondary" target="_blank">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></a>
   </div>
 </div>
 
